@@ -1,0 +1,47 @@
+.body {
+    background-color: rgb(247 218 218);
+}
+.navigation{
+    list-style-type:none;
+    display: flex;
+    padding: 0;
+    margin: 0;
+    background-color: #010202;
+    justify-content: center;
+}
+.navigation li{
+    padding: 15px;
+}
+
+.navigation li a{
+    text-decoration: none;
+    color: rgb(209, 181, 181);
+    font-size: 22px; 
+}
+img {
+    border-radius: 50%;
+    padding: 50px 25px;
+    width: 500px
+}
+#image {
+    display: flex;
+    gap: 20px;
+    padding-right: 20px;
+    border-right: 1px solid black;
+    background-color: rgb(66, 51, 51);
+}
+#about {
+    padding: 155px 20px 20px 20px;
+}
+.bottom {
+    margin-left: 20px;
+}
+.skill li {
+    font-size: 20px;
+}
+#exp p {
+    font-size: 20px;
+}
+#contact p{
+    font-size: 20px;
+}
